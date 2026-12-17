@@ -4,6 +4,21 @@ A full-stack MERN platform designed for students and young professionals in Indi
 
 ---
 
+## Live Deployment
+
+- **Live Web App (Vercel):** https://financial-habit-builder-wealth-grow-jade.vercel.app
+- **Live REST API (Render):** https://finhabit-api-y1mj.onrender.com (Health check: `https://finhabit-api-y1mj.onrender.com/api/health`)
+- **Database:** MongoDB Atlas (`finhabit` database)
+
+### Demo Credentials
+
+| Role | Email | Password |
+| --- | --- | --- |
+| **Admin** | `admin@finhabit.in` | `Admin@FinHabit2026` |
+| **Standard User** | `aarav@finhabit.in` | `FinHabit@123` |
+
+---
+
 ## Key Features
 
 1. **Authentication & Financial Profile**
