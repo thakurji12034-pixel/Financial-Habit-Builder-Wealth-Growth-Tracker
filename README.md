@@ -8,6 +8,7 @@ A full-stack MERN platform designed for students and young professionals in Indi
 
 - **Live Web App (Vercel):** https://financial-habit-builder-wealth-grow-jade.vercel.app
 - **Live REST API (Render):** https://finhabit-api-y1mj.onrender.com (Health check: `https://finhabit-api-y1mj.onrender.com/api/health`)
+- **Project Explanation Video:** [Watch Walkthrough Video (WEBM)](https://github.com/thakurji12034-pixel/Financial-Habit-Builder-Wealth-Growth-Tracker/raw/main/docs/demo/FinHabit_Project_Explanation.webm)
 - **Database:** MongoDB Atlas (`finhabit` database)
 
 ### Demo Credentials
@@ -171,6 +172,7 @@ VITE_API_URL=https://your-render-api.onrender.com/api
 ---
 
 ## Documentation
+- [Project Explanation Video (WEBM)](./docs/demo/FinHabit_Project_Explanation.webm)
 - [Project Report (PDF)](./docs/report/FinHabit_Project_Report.pdf)
 - [Project Report (Word DOCX)](./docs/report/FinHabit_Project_Report.docx)
 - [Product Requirements Document (PRD)](./docs/PRD.md)
