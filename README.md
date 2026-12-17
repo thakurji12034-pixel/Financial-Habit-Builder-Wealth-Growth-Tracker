@@ -171,5 +171,7 @@ VITE_API_URL=https://your-render-api.onrender.com/api
 ---
 
 ## Documentation
+- [Project Report (PDF)](./docs/report/FinHabit_Project_Report.pdf)
+- [Project Report (Word DOCX)](./docs/report/FinHabit_Project_Report.docx)
 - [Product Requirements Document (PRD)](./docs/PRD.md)
 - [Architecture & Database Diagram](./docs/ARCHITECTURE.md)
